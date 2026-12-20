@@ -2,6 +2,35 @@
 
 **At what download volume does moving storage stop saving money?** Compare Cloudflare R2 Standard (r2), Backblaze B2 pay-as-you-go (b2) and optionally R2 Infrequent Access (ia). Get costs, payback and the monthly traffic level where Standard first costs less than B2. Runs locally. No keys, telemetry, account discovery or cloud changes.
 
+## Compare Cloudflare R2 and Backblaze B2 storage costs
+
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.natezhn%2Fbucketbrief/versions/latest) · [Release and checksums](https://github.com/natezhn/bucketbrief/releases/tag/v0.1.0) · [Agent Skill](skills/bucketbrief/SKILL.md)
+
+Choose one client setup below. Both use [uv](https://docs.astral.sh/uv/) to launch the local MCP server. Initial setup downloads the published wheel and dependencies.
+
+**Codex**
+
+```sh
+codex mcp add bucketbrief -- uvx --from 'bucketbrief[mcp] @ https://github.com/natezhn/bucketbrief/releases/download/v0.1.0/bucketbrief-0.1.0-py3-none-any.whl' bucketbrief-mcp
+```
+
+**Claude Code**
+
+```sh
+claude mcp add --transport stdio bucketbrief -- uvx --from 'bucketbrief[mcp] @ https://github.com/natezhn/bucketbrief/releases/download/v0.1.0/bucketbrief-0.1.0-py3-none-any.whl' bucketbrief-mcp
+```
+
+**Optional Agent Skill**
+
+The [skill](skills/bucketbrief/SKILL.md) explains when to use `compare_storage`, how to interpret the result and how to run a CLI example without configuring MCP. Review the instructions before installing.
+
+```sh
+npx skills add natezhn/bucketbrief --skill bucketbrief
+```
+
+The third-party [skills CLI](https://skills.sh/docs/faq) collects anonymous installation metrics by default. Set `DISABLE_TELEMETRY=1` to opt out. BucketBrief sends no usage data.
+
+
 ## Install for an agent
 
 Download [bucketbrief.mcpb](https://github.com/natezhn/bucketbrief/releases/download/v0.1.0/bucketbrief.mcpb) and open it in a client supporting MCPB 0.4 with the uv runtime. For other stdio hosts, install [uv](https://docs.astral.sh/uv/) and use this configuration.
@@ -49,3 +78,8 @@ With this snapshot, the example yields $209.39–$212.85 for R2 and $212.57 for 
 Sources reviewed December 20, 2026 · [Cloudflare](https://developers.cloudflare.com/r2/pricing/) · [Backblaze](https://www.backblaze.com/cloud-storage/pricing)
 
 [Report a discrepancy](https://github.com/natezhn/bucketbrief/issues/new) using synthetic inputs and public pricing links. Omit credentials and private bills. See [usage terms](NOTICE.txt).
+
+## Related local tools
+
+- [WheelBrief](https://github.com/natezhn/wheelbrief) · Check Python wheel compatibility before a dependency upgrade
+- [BatchBrief](https://github.com/natezhn/batchbrief) · Plan paginated searches under an API rate limit
