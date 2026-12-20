@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bucketbrief"
+version = "0.1.0"
+description = "Offline object storage pricing and migration scenarios"
+requires-python = ">=3.11"
+readme = "README.md"
+license-files = ["NOTICE.txt"]
+
+[project.optional-dependencies]
+mcp = ["mcp==1.30.0"]
+
+[project.scripts]
+bucketbrief = "bucketbrief.cli:main"
+bucketbrief-mcp = "bucketbrief.server:main"
+
+[tool.setuptools]
+packages = ["bucketbrief"]
+
+[tool.setuptools.package-data]
+bucketbrief = ["rates.json"]
+
+[project.urls]
+Repository = "https://github.com/natezhn/bucketbrief"
+Issues = "https://github.com/natezhn/bucketbrief/issues"

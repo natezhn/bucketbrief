@@ -1,0 +1,15 @@
+{
+  "reviewed": "2026-12-20",
+  "r2": {
+    "url": "https://developers.cloudflare.com/r2/pricing/",
+    "new_start": "2027-01-01", "existing_start": "2027-03-15",
+    "storage": "0.015", "revised": "0.0185", "free_gb": 10,
+    "a": "4.50", "b": "0.36", "free_a": 1000000, "free_b": 10000000,
+    "ia_storage": "0.01", "ia_retrieval": "0.01", "ia_a": "9.00", "ia_b": "0.90",
+    "ia_min_days": 30
+  },
+  "b2": {
+    "url": "https://www.backblaze.com/cloud-storage/pricing",
+    "storage_tb": "6.95", "free_gb": 10, "egress_multiplier": 3, "excess_gb": "0.01"
+  }
+}

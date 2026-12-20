@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.natezhn/bucketbrief",
+  "title": "BucketBrief",
+  "description": "Compare Cloudflare R2 and Backblaze B2 costs, migration payback and download thresholds.",
+  "repository": {
+    "url": "https://github.com/natezhn/bucketbrief",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/natezhn/bucketbrief/releases/download/v0.1.0/bucketbrief.mcpb",
+      "fileSha256": "2b65902dd7eedf86ce7566f63329590c9439c0807f2a0ddab2178e7d0209f056",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
