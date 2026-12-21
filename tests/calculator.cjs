@@ -11,3 +11,7 @@ assert.ok(even.low > even.b2 && peak.high < peak.b2);
 assert.equal(estimate(10, 0, Array(12).fill(30)).b2, 0);
 assert.equal(estimate(10, 0, Array(12).fill(31)).b2, 12);
 assert.equal(estimate(10, 555, Array(12).fill(0)).b2, 555);
+const fresh = estimate(10000, 25000, Array(12).fill(37500), false);
+assert.equal(fresh.low, 221778);
+assert.equal(fresh.high, fresh.low);
+assert.equal(fresh.b2, even.b2);

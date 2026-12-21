@@ -1,14 +1,14 @@
 'use strict';
 
 // All usage in decimal GB. Round the final invoice once per provider.
-function estimate(stored, moveCents, months) {
+function estimate(stored, moveCents, months, existing = true) {
   const billed = Math.max(0, stored - 10);
   const allowance = 3 * stored;
   const total = months.reduce((sum, gb) => sum + gb, 0);
   const excess = months.reduce((sum, gb) => sum + Math.max(0, gb - allowance), 0);
   const hidden = excess - Math.max(0, total - 12 * allowance);
-  const low = Math.round(billed * (3 * 150 + 9 * 185) / 100);
-  const high = Math.round(billed * (2 * 150 + 10 * 185) / 100);
+  const low = Math.round(billed * (existing ? 3 * 150 + 9 * 185 : 12 * 185) / 100);
+  const high = Math.round(billed * (existing ? 2 * 150 + 10 * 185 : 12 * 185) / 100);
   const b2 = Math.round(billed * 695 * 365 / 30000) + moveCents + excess;
   return {low, high, b2, total, excess, hidden, allowance};
 }
@@ -30,6 +30,10 @@ function mount() {
   });
 
   function render() {
+    const existing = get('plan').value === 'existing';
+    get('rate').textContent = existing
+      ? 'R2 storage costs $0.015 per GB-month until March 15, 2027, then $0.0185.'
+      : 'R2 storage costs $0.0185 per GB-month. This estimate assumes a full year starting January 1, 2027.';
     const valid = [...fields, get('stored'), get('fee')].every(input => input.validity.valid);
     const months = fields.map(input => Math.round(input.valueAsNumber * 1000));
     const capacity = Math.round(get('stored').valueAsNumber * 1000);
@@ -47,7 +51,7 @@ function mount() {
       return;
     }
     const {low, high, b2, total, hidden, excess, allowance} =
-      estimate(capacity, Math.round(get('fee').valueAsNumber * 100), months);
+      estimate(capacity, Math.round(get('fee').valueAsNumber * 100), months, existing);
     const stale = Date.now() >= Date.UTC(2027, 0, 20);
     get('answer').textContent = stale ? 'Historical rates · verify pricing first'
       : b2 > high ? 'Stay on R2 · save ' + range(b2 - high, b2 - low)

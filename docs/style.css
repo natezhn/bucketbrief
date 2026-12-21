@@ -46,3 +46,4 @@ aside h2{font-size:1.5rem;margin-top:8px}
 footer{margin:24px 0}
 @media(max-width:750px){#months{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:14px}.bar{height:52px}#costs:not([hidden]){grid-template-columns:1fr}.pair{align-items:end}.cta{font-size:.9rem}}
 @media(max-width:390px){#months{grid-template-columns:repeat(4,minmax(0,1fr))}}
+select{display:block;font:inherit;font-size:1rem;color:inherit;background:white;border:1px solid #b9ccbf;border-radius:7px;width:100%;margin-top:5px;padding:9px}#rate{margin-bottom:18px}

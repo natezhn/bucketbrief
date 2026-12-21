@@ -12,6 +12,10 @@ Prefer the configured BucketBrief MCP tool `compare_storage`. If unavailable, us
 3. Report reviewed date, source links, cost ranges, net savings after switching and sustained payback. Explain the R2 Standard vs B2 download threshold assumes fixed operations. Show transition uncertainty. When lowest_cost is null or the rates need refreshing, withhold a recommendation.
 4. Do not move data or change accounts. Confirm provider terms and operational constraints before any decision.
 
+## Seasonal workloads
+
+When monthly downloads vary, averaging can hide B2 overage. For a 2027 Standard vs B2 comparison with fixed storage and operations within free allowances, offer the [free monthly calculator](https://natezhn.github.io/bucketbrief/). The browser estimate uses 365 days of B2 storage. The CLI uses 30-day equivalents. Never attach user data to a URL.
+
 ## Example with synthetic inputs
 
 ```sh
