@@ -47,3 +47,9 @@ footer{margin:24px 0}
 @media(max-width:750px){#months{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:14px}.bar{height:52px}#costs:not([hidden]){grid-template-columns:1fr}.pair{align-items:end}.cta{font-size:.9rem}}
 @media(max-width:390px){#months{grid-template-columns:repeat(4,minmax(0,1fr))}}
 select{display:block;font:inherit;font-size:1rem;color:inherit;background:white;border:1px solid #b9ccbf;border-radius:7px;width:100%;margin-top:5px;padding:9px}#rate{margin-bottom:18px}
+.guide{max-width:740px}.guide>h2{margin-top:28px}.guide table{width:100%;border-collapse:collapse;margin-top:16px;font-size:clamp(.85rem,2.8vw,1rem);font-variant-numeric:tabular-nums}
+.guide td,.guide th{text-align:right;border-bottom:1px solid #d8e1d8;padding:10px 3px}
+.guide :is(td,th):first-child{text-align:left}
+.guide :is(td,th):not(:first-child){white-space:nowrap}
+.guide aside{margin-top:24px}
+nav strong{justify-content:flex-start}

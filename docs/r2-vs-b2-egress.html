@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Cloudflare R2 vs Backblaze B2 egress costs in 2027 · BucketBrief</title>
+<meta name="description" content="How do 450 TB of downloads cost $450 more on B2 with seasonal traffic? See the math, the R2 price change dates and when a CDN changes the comparison.">
+<meta property="og:title" content="R2 vs B2 · The $450 cost of averaging traffic">
+<meta property="og:description" content="One 10 TB bucket, two download patterns, opposite migration decisions. See the example and try the free calculator.">
+<link rel="canonical" href="https://natezhn.github.io/bucketbrief/r2-vs-b2-egress.html">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header><nav><strong>BucketBrief</strong><a href="./">Free calculator</a></nav></header>
+<main class="guide">
+<p class="tag">R2 vs B2 · 2027 pricing example</p>
+<h1>The $450 cost of averaging your downloads</h1>
+<p>A team stores 10 TB in Cloudflare R2 and expects 450 TB of direct downloads next year. Switching to Backblaze B2 costs $250. Should they move?</p>
+<p>With steady traffic, moving saves about $118–153. With a busy final quarter, staying on R2 saves about $297–332. The annual volume is identical.</p>
+<section class="card">
+<h2>How the same 450 TB produces two bills</h2>
+<table>
+<thead><tr><th>2027 example</th><th>Even</th><th>Seasonal</th></tr></thead>
+<tbody>
+<tr><td>Jan–Sep, each month</td><td>37.5 TB</td><td>25 TB</td></tr>
+<tr><td>Oct–Dec, each month</td><td>37.5 TB</td><td>75 TB</td></tr>
+<tr><td>B2 billed downloads</td><td>90 TB</td><td>135 TB</td></tr>
+<tr><td>B2 egress charges</td><td>$900</td><td>$1,350</td></tr>
+<tr><td>B2 total with move</td><td>$1,994.74</td><td>$2,444.74</td></tr>
+<tr><td>Lower estimate</td><td>B2</td><td>R2</td></tr>
+</tbody></table>
+<p>The existing R2 account costs an estimated $2,112.89–2,147.85 under either pattern.</p>
+<a class="cta" href="./">Compare your twelve months</a>
+</section>
+<h2>Calculate excess downloads one month at a time</h2>
+<p><a href="https://www.backblaze.com/cloud-storage/pricing">Backblaze B2</a> includes direct downloads up to three times average monthly storage. At 10 TB stored, each month includes 30 TB. Subtract 30 TB from that month’s downloads, floor the result at zero and multiply by $10 per decimal TB.</p>
+<p>Steady demand puts 7.5 TB over the allowance in every month. The seasonal case exceeds it by 45 TB in just three months. Nine months of unused allowance cannot offset those peaks.</p>
+<h2>When does the 2027 R2 rate apply?</h2>
+<p>For <a href="https://developers.cloudflare.com/r2/pricing/">Cloudflare R2 Standard</a>, new and restarted pay-as-you-go subscriptions from January 1 use $0.0185 per GB-month. Earlier uninterrupted subscriptions keep $0.015 until March 15. The example prices all of March at either rate to show a range.</p>
+<h2>Check your delivery route first</h2>
+<p>Backblaze lists free egress through eligible CDN and compute partners. If your traffic qualifies, this direct-download example could overstate costs. Check the actual route and any downstream fees. For mixed traffic, enter only billable-route downloads before the monthly allowance.</p>
+<p class="hint">Illustration reviewed December 21, 2026. Assumes constant storage, 10 GB free per provider, free operation allowances, B2 storage at $6.95 per TB per 30 days over 365 days, no taxes or discounts. Check current rates before deciding.</p>
+<aside><h2>Would a $9 migration report help?</h2>
+<p>We're considering growth scenarios, operation costs and exportable results for people and agents. Tell us what you would use.</p>
+<a class="cta" href="https://bucketbrief-interest.tiledmask129.chatgpt.site/">Give feedback without an account</a>
+<p class="hint">No payment, signup or commitment.</p></aside>
+<footer><a href="./">Calculator</a> · <a href="https://github.com/natezhn/bucketbrief">CLI and MCP tools</a></footer>
+</main></body></html>

@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://natezhn.github.io/bucketbrief/">
 <link rel="icon" href="data:,">
 <title>Cloudflare R2 vs Backblaze B2 cost calculator · BucketBrief</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script defer src="calculator.js?v=2"></script>
 </head>
 <body>
@@ -44,6 +44,7 @@
 <div id="costs"><div>Stay on R2<strong id="r2"></strong></div><div>Move to B2, including switch<strong id="b2"></strong></div></div>
 </section>
 <p id="insight"></p>
+<p><a href="r2-vs-b2-egress.html">Why averaging 450 TB of downloads can hide $450 in fees</a></p>
 <details><summary>Rates, assumptions and limits</summary>
 <p>Rates reviewed December 21, 2026. Estimates use decimal TB, constant storage and direct internet downloads. Include engineering time, transfer fees and overlap in your move cost.</p>
 <p><a href="https://developers.cloudflare.com/r2/pricing/">R2 Standard pricing</a> uses $0.0185 per GB-month from January 1 for new or restarted subscriptions. For uninterrupted subscriptions started before 2027, storage changes from $0.015 to $0.0185 per GB-month on March 15. The range prices March entirely at either rate. Operations must fit within the monthly free tier.</p>
@@ -54,8 +55,8 @@
 <p class="tag">Optional · Price feedback</p>
 <h2>Would you pay $9 for a migration report?</h2>
 <p>We're considering a one-time report generated locally from twelve monthly totals. It would compare growth and peak traffic, include operation counts and export a shareable summary and JSON for your agent.</p>
-<a class="cta" href="https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml">Express $9 interest on GitHub ↗</a>
-<p class="hint">No checkout or commitment. Requires a GitHub account. Responses are public. Keep bills, files and usage data private. No calculator inputs are attached.</p>
+<a class="cta" href="https://bucketbrief-interest.tiledmask129.chatgpt.site/">Give feedback without an account</a>
+<p class="hint">No payment, email or commitment. Your calculator inputs stay here. Prefer a public response? <a href="https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml">Use GitHub</a>.</p>
 </aside>
 <footer>Free calculator · <a href="https://github.com/natezhn/bucketbrief#readme">Use the local CLI or MCP server</a></footer>
 </main>
