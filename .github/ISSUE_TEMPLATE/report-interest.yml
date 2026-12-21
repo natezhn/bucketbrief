@@ -1,0 +1,37 @@
+name: "$9 migration report interest"
+description: "Tell us if you would pay $9 once for a local R2 vs B2 migration report. No order or payment."
+title: "$9 migration report interest"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** GitHub will display your username and responses. Do not share invoices, usage numbers, account names, files or credentials.
+        The proposed local tool would import twelve monthly totals, model usage growth and spikes, include operation counts and export a decision summary and JSON. This is a nonbinding interest check. Nothing is for sale here.
+  - type: dropdown
+    id: decision
+    attributes:
+      label: Which decision would you use it for?
+      options:
+        - Decide whether to move from R2 to B2
+        - Estimate the cost of traffic spikes
+        - Compare growth scenarios for a budget
+        - Prepare a migration recommendation for a team
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Preferred output
+      options:
+        - Shareable report
+        - JSON for an agent
+        - Both
+    validations:
+      required: true
+  - type: checkboxes
+    id: price
+    attributes:
+      label: Price interest
+      options:
+        - label: "I would pay $9 once for this report. I understand this is nonbinding."
+          required: true

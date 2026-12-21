@@ -1,0 +1,13 @@
+const assert = require('node:assert/strict');
+const estimate = require('../docs/calculator.js');
+const even = estimate(10000, 25000, Array(12).fill(37500));
+const peak = estimate(10000, 25000, [...Array(9).fill(25000), 75000, 75000, 75000]);
+assert.equal(even.total, peak.total);
+assert.equal(even.hidden, 0);
+assert.equal(peak.hidden, 45000);
+assert.equal(peak.b2 - even.b2, 45000);
+assert.deepEqual([even.low, even.high, even.b2, peak.b2], [211289, 214785, 199474, 244474]);
+assert.ok(even.low > even.b2 && peak.high < peak.b2);
+assert.equal(estimate(10, 0, Array(12).fill(30)).b2, 0);
+assert.equal(estimate(10, 0, Array(12).fill(31)).b2, 12);
+assert.equal(estimate(10, 555, Array(12).fill(0)).b2, 555);

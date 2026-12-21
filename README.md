@@ -2,6 +2,14 @@
 
 **At what download volume does moving storage stop saving money?** Compare Cloudflare R2 Standard (r2), Backblaze B2 pay-as-you-go (b2) and optionally R2 Infrequent Access (ia). Get costs, payback and the monthly traffic level where Standard first costs less than B2. Runs locally. No keys, telemetry, account discovery or cloud changes.
 
+## [Try the free R2 vs B2 calculator](https://natezhn.github.io/bucketbrief/)
+
+**Same 450 TB of downloads, $450 difference.** For an existing R2 subscription with 10 TB stored and a $250 move, the 2027 example favors B2 by $118–153 with steady downloads. Three 75 TB months and nine 25 TB months instead favor R2 by $297–332. B2's unused download allowance cannot carry over to a peak month.
+
+Switch between Even and Seasonal, or edit the twelve monthly totals in your browser. No account or upload needed. The calculator uses 365 days for B2 storage and assumes operations within free allowances. The CLI and MCP estimates below use constant workloads and 30-day B2 storage equivalents.
+
+**Would you pay $9 once for a local migration report?** We're considering an import of twelve monthly totals, growth and peak scenarios, operation costs, a shareable summary and JSON. [Express interest on GitHub](https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml). Responses are public. No bills, usage data or credentials please. No order, payment or commitment.
+
 ## Compare Cloudflare R2 and Backblaze B2 storage costs
 
 [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.natezhn%2Fbucketbrief/versions/latest) · [Release and checksums](https://github.com/natezhn/bucketbrief/releases/tag/v0.1.0) · [Agent Skill](skills/bucketbrief/SKILL.md)

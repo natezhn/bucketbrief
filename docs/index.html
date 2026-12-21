@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Free Cloudflare R2 vs Backblaze B2 calculator for 2027. Compare monthly download spikes, storage costs and one-time migration costs.">
+<meta property="og:title" content="BucketBrief · R2 vs B2 cost calculator">
+<meta property="og:description" content="See how the same 450 TB of downloads can change a migration decision.">
+<link rel="canonical" href="https://natezhn.github.io/bucketbrief/">
+<link rel="icon" href="data:,">
+<title>Cloudflare R2 vs Backblaze B2 cost calculator · BucketBrief</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="calculator.js"></script>
+</head>
+<body>
+<header><nav><strong><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><path fill="#144b40" d="m1 20 15-8 15 8-15 8z"/><path fill="#35a67a" d="m1 14 15-8 15 8-15 8z"/><path fill="#a4eb9d" d="m1 8 15-8 15 8-15 8z"/></svg>BucketBrief</strong>
+<a href="https://github.com/natezhn/bucketbrief">GitHub ↗</a></nav></header>
+<main>
+<p class="tag">2027 · Storage calculator</p>
+<h1>Cloudflare R2 or Backblaze B2?</h1>
+<p class="intro">Should you move off R2 Standard? Compare a year of direct downloads on an existing R2 account with a move to B2. Your numbers stay in this tab.</p>
+<noscript>This calculator needs JavaScript. The source and free command-line tool are on GitHub.</noscript>
+<section class="card">
+<div class="pair">
+<label>Stored each month (TB)<input id="stored" type="number" required min="0.001" max="1000000" step="0.001" value="10"></label>
+<label>One-time move cost ($)<input id="fee" type="number" required min="0" max="100000000" step="0.01" value="250"></label>
+</div>
+<div class="row"><h2>Monthly downloads (TB)</h2>
+<div class="toggle"><button id="even" aria-pressed="false">Even</button><button id="burst" aria-pressed="true">Seasonal</button></div></div>
+<p class="hint">Try either preset to reset the monthly values. Both examples deliver 450 TB a year.</p>
+<div id="months"></div>
+<div class="key"><span>Within B2 allowance</span><span>Above allowance</span></div>
+</section>
+<section class="result" aria-live="polite">
+<p class="tag">Estimated annual difference</p>
+<h2 id="answer"></h2><p id="reason"></p>
+<div id="costs"><div>Stay on R2<strong id="r2"></strong></div><div>Move to B2, including switch<strong id="b2"></strong></div></div>
+</section>
+<p id="insight"></p>
+<details><summary>Rates, assumptions and limits</summary>
+<p>Rates reviewed December 21, 2026. Estimates use decimal TB, constant storage and direct internet downloads. Include engineering time, transfer fees and overlap in your move cost.</p>
+<p><a href="https://developers.cloudflare.com/r2/pricing/">R2 Standard pricing</a> assumes a pay-as-you-go subscription started before 2027. Storage changes from $0.015 to $0.0185 per GB-month on March 15. The range prices March entirely at either rate. Operations must fit within the monthly free tier.</p>
+<p><a href="https://www.backblaze.com/cloud-storage/pricing">B2 pricing</a> uses $6.95 per TB per 30 days, prorated for 365 days. Each month, direct downloads above three times stored volume cost $0.01 per GB. The example assumes the first 10 GB of storage is free with each provider and the full allowances are available.</p>
+<p>Excludes discounts, taxes, partner routes, availability and service differences. Verify terms before migrating. This page makes no changes to your storage.</p>
+</details>
+<aside id="interest">
+<p class="tag">Optional · Price feedback</p>
+<h2>Would you pay $9 for a migration report?</h2>
+<p>We're considering a one-time report generated locally from twelve monthly totals. It would compare growth and peak traffic, include operation counts and export a shareable summary and JSON for your agent.</p>
+<a class="cta" href="https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml">Express $9 interest on GitHub ↗</a>
+<p class="hint">No checkout or commitment. Requires a GitHub account. Responses are public. Keep bills, files and usage data private. No calculator inputs are attached.</p>
+</aside>
+<footer>Free calculator · <a href="https://github.com/natezhn/bucketbrief#readme">Use the local CLI or MCP server</a></footer>
+</main>
+</body></html>
