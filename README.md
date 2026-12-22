@@ -10,7 +10,7 @@
 
 [Read the sample decision report](https://natezhn.github.io/bucketbrief/sample.html) · [Sample JSON](https://natezhn.github.io/bucketbrief/sample.json). The website counts aggregate events once per tab session without sending workload values or visitor IDs. The CLI and MCP server remain offline during estimates.
 
-**Would you pay $9 once for a local migration report?** We're considering an import of twelve monthly totals, growth and peak scenarios, operation costs, a shareable summary and JSON. [Give private feedback without an account](https://bucketbrief-interest.tiledmask129.chatgpt.site/) or [express interest publicly on GitHub](https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml). No bills, usage data or credentials please. No order, payment or commitment.
+**Would you pay $9 once for a local migration report?** We're considering an import of twelve monthly totals, growth and peak scenarios, operation costs, a shareable summary and JSON. [Give private feedback without an account](https://bucketbrief-interest.tiledmask129.chatgpt.site/) or [express interest publicly on GitHub](https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml). No bills, usage data or credentials please. You can request one launch email after feedback. No order, payment or commitment.
 
 ## Compare Cloudflare R2 and Backblaze B2 storage costs
 
