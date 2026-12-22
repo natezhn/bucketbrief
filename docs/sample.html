@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Should we move 10 TB off R2? · BucketBrief sample report</title>
+<link rel="icon" href="bucketbrief.svg">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.result strong{font:normal clamp(2rem,7vw,3.5rem)/1.2 Georgia,serif;display:block}
+.result p{margin-bottom:0}
+.track{display:flex;max-width:100%;height:12px;border-radius:4px;overflow:hidden;background:#d7e8de;margin-top:6px}
+.track i{background:#196653}.track b{background:#ec924a}
+.card p{margin-bottom:6px}
+@media print{nav,footer,aside,.links{display:none}body{background:white;font-size:10pt}main{padding:0;width:100%}.result,.card{break-inside:avoid;print-color-adjust:exact}h1{font-size:26pt}.guide>h2{margin-top:10px}}
+</style>
+<script defer src="count.js"></script>
+</head>
+<body data-page="sample">
+<header><nav><strong>BucketBrief</strong><a href="./">Free calculator</a></nav></header>
+<main class="guide">
+<p class="tag">Sample migration report · Synthetic workload · 2027</p>
+<h1>Keep the archive on R2</h1>
+<p class="intro">A media team stores 10 TB and expects 450 TB of direct downloads. Its final quarter accounts for half the traffic. The team has an existing R2 Standard subscription and would spend $250 to switch.</p>
+<section class="result">
+<h2>Estimated first-year savings by staying</h2>
+<strong>$296.89 – $331.85</strong>
+<p>Even with a free migration, B2 would cost at least $46.89 more under this traffic pattern.</p>
+</section>
+<section class="card">
+<h2>Where the bill changes</h2>
+<p>January–September · 25 TB per month, all included</p>
+<div class="track" aria-hidden="true"><i style="width:33.333%"></i></div>
+<p>October–December · 75 TB per month, 45 TB extra</p>
+<div class="track" aria-hidden="true"><i style="width:40%"></i><b style="width:60%"></b></div>
+<p class="hint">Green shows included traffic. Orange marks the 135 TB billed across three peak months. Averaging downloads across the year would miss $450 in fees.</p>
+<table><thead><tr><th>Annual cost</th><th>Stay on R2</th><th>Move to B2</th></tr></thead>
+<tbody>
+<tr><td>Storage</td><td>$2,112.89–<wbr>$2,147.85</td><td>$844.74</td></tr>
+<tr><td>Downloads</td><td>$0</td><td>$1,350</td></tr>
+<tr><td>Move</td><td>$0</td><td>$250</td></tr>
+<tr><th>Total</th><th>$2,112.89–<wbr>$2,147.85</th><th>$2,444.74</th></tr>
+</tbody></table>
+</section>
+<h2>What would change the decision?</h2>
+<p><b>15% fewer direct downloads in each peak month.</b> If an eligible free delivery route takes 11.25 TB each month in the final quarter, B2 falls to $2,107.24. Just $5.65 of added annual delivery costs would erase its advantage against the low R2 estimate.</p>
+<p><b>20% more peak traffic.</b> At 90 TB per peak month, B2 rises to $2,894.74. Staying saves at least $746.89. Confirm the route and review the three busiest months before switching.</p>
+<p class="hint">December 21, 2026 estimate in USD. Constant storage, 10 GB free on each provider, operations within free tiers, no tax or discounts. <a href="https://developers.cloudflare.com/r2/pricing/">R2</a> range brackets the March rate change. <a href="https://www.backblaze.com/cloud-storage/pricing">B2</a> uses 365 days and a fresh 30 TB allowance each month. Verify current rates and partner eligibility.</p>
+<p class="links"><a href="sample.json" download>Download sample JSON</a> · <a href="./">Try your own numbers</a> · <a href="r2-vs-b2-egress.html">Check the math</a></p>
+<aside><h2>Would this decision be worth $9 with your numbers?</h2>
+<p>This example is free. The proposed one-time report would run locally, include operation costs and export a summary and JSON. No orders or payments.</p>
+<a class="cta" href="https://bucketbrief-interest.tiledmask129.chatgpt.site/">Give feedback without an account</a></aside>
+<footer>BucketBrief · Sample only<p class="hint">We count page opens, calculator interactions and clicks to JSON or feedback once per tab session. No visitor IDs or calculator values are sent. We skip counting when your browser signals GPC or Do Not Track.</p></footer>
+</main></body></html>

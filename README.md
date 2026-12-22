@@ -8,6 +8,8 @@
 
 [See the egress math and when a CDN changes the decision](https://natezhn.github.io/bucketbrief/r2-vs-b2-egress.html). Switch between Even and Seasonal, or edit the twelve monthly totals in your browser. No account or upload needed. The calculator uses 365 days for B2 storage and assumes operations within free allowances. The CLI and MCP estimates below use constant workloads and 30-day B2 storage equivalents.
 
+[Read the sample decision report](https://natezhn.github.io/bucketbrief/sample.html) · [Sample JSON](https://natezhn.github.io/bucketbrief/sample.json). The website counts aggregate events once per tab session without sending workload values or visitor IDs. The CLI and MCP server remain offline during estimates.
+
 **Would you pay $9 once for a local migration report?** We're considering an import of twelve monthly totals, growth and peak scenarios, operation costs, a shareable summary and JSON. [Give private feedback without an account](https://bucketbrief-interest.tiledmask129.chatgpt.site/) or [express interest publicly on GitHub](https://github.com/natezhn/bucketbrief/issues/new?template=report-interest.yml). No bills, usage data or credentials please. No order, payment or commitment.
 
 ## Compare Cloudflare R2 and Backblaze B2 storage costs

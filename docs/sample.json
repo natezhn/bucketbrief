@@ -1,0 +1,94 @@
+{
+  "synthetic": true,
+  "year": 2027,
+  "currency": "USD",
+  "constant_storage_gb": 10000,
+  "move_cents": 25000,
+  "existing_r2": true,
+  "operations_within_free_tiers": true,
+  "incremental_partner_fees_cents": 0,
+  "source": "https://natezhn.github.io/bucketbrief/sample.html",
+  "cases": [
+    {
+      "scenario": "direct",
+      "direct_gb_by_month": [
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        75000,
+        75000,
+        75000
+      ],
+      "excess_gb": 135000,
+      "r2_cents": [
+        211289,
+        214785
+      ],
+      "b2_with_move_cents": 244474,
+      "stay_savings_cents": [
+        29689,
+        33185
+      ]
+    },
+    {
+      "scenario": "free_partner_15_percent_peak",
+      "direct_gb_by_month": [
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        63750,
+        63750,
+        63750
+      ],
+      "excess_gb": 101250,
+      "r2_cents": [
+        211289,
+        214785
+      ],
+      "b2_with_move_cents": 210724,
+      "stay_savings_cents": [
+        -4061,
+        -565
+      ]
+    },
+    {
+      "scenario": "peak_growth_20_percent",
+      "direct_gb_by_month": [
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        90000,
+        90000,
+        90000
+      ],
+      "excess_gb": 180000,
+      "r2_cents": [
+        211289,
+        214785
+      ],
+      "b2_with_move_cents": 289474,
+      "stay_savings_cents": [
+        74689,
+        78185
+      ]
+    }
+  ]
+}
